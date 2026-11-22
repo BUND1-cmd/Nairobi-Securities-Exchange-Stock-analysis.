@@ -39,3 +39,17 @@
 - Status: unexplained. Looks like a one-off large trade or data error, not a change in value.
 - Decision: rows kept in the clean data and flagged with `spike_flag = True` for 21 to 30 Aug 2024. Excluded from return statistics in the main analysis. Tested with and without in the Stage 5 robustness check.
 - Check still open: search NSE and I&M announcements for August 2024. If none found, the status stays unexplained.
+
+## No-trade days (bank universe, 2020 to 2024)
+
+- Flag: `no_trade = True` where Volume is `-` in the raw file.
+- NBK: 1,240 of 1,241 rows (no trades in practice). Kept in the data, excluded from return statistics.
+- SBIC: 192 rows. Thinly traded, flagged.
+- DTK: 33, IMH: 39, HFCK: 8, ABSA: 2, SCBK: 3, NCBA: 1.
+- ABSA, COOP, EQTY, KCB: 0.
+
+## Volume and 12-month columns
+
+- IMH volume check: raw volume on 4 May 2021 was 1,314,800. The bonus rule doubles it to 2,629,600, which is correct.
+- 12-month columns (12m Low, 12m High): inconsistent in the raw file. Example: 4 May 2021 shows a 12m high of 27.25 while the day's high is 46.95. Halving them does not fix this.
+- Decision: 12m columns are excluded from the analysis and not used in any calculation. They stay in the raw files.

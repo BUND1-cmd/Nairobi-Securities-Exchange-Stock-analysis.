@@ -61,3 +61,9 @@ if __name__ == '__main__':
     per_bank, bank_avg = primary_table(df)
     print(per_bank.round(4))
     print(bank_avg.round(4))
+
+    df_no2020 = df[df['date'].dt.year != 2020]
+    per_bank_no2020, bank_avg_no2020 = primary_table(df_no2020)
+    print('--- Test 1: excluding 2020 ---')
+    print(bank_avg_no2020.round(4))
+    print(per_bank_no2020.round(4))

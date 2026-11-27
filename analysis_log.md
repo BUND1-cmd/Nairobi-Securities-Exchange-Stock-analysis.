@@ -22,3 +22,49 @@ Decisions
 - Equal weighting over 10 banks may not match the NSE banking index.
 - Price returns understate shareholder returns in years with dividends.
 - Annual NPL cannot show the timing of changes within a year.
+
+stage 4 results
+NPL labels: {2020: 'rising', 2021: 'falling', 2022: 'falling', 2023: 'rising', 2024: 'rising'}
+           date       ret    vol_20 npl_label
+3679 2021-05-03  0.020431  0.020598   falling
+3690 2021-05-04 -0.042269  0.021424   falling
+3701 2021-05-05 -0.006969  0.021418   falling
+3712 2021-05-06 -0.002339  0.020481   falling
+3723 2021-05-07 -0.001172  0.020420   falling
+3734 2021-05-10  0.000000  0.020443   falling
+3745 2021-05-11  0.166667  0.043484   falling
+3756 2021-05-12 -0.012072  0.043592   falling
+                avg_ret  avg_vol  days
+code npl_label                        
+ABSA falling     0.0006   0.0126   496
+     rising      0.0002   0.0132   741
+COOP falling     0.0001   0.0122   496
+     rising      0.0001   0.0134   743
+DTK  falling    -0.0007   0.0172   482
+     rising      0.0001   0.0191   724
+EQTY falling     0.0005   0.0139   496
+     rising     -0.0003   0.0159   743
+HFCK falling     0.0004   0.0295   494
+     rising      0.0001   0.0327   737
+IMH  falling    -0.0004   0.0148   491
+     rising      0.0010   0.0185   701
+KCB  falling     0.0001   0.0120   496
+     rising     -0.0001   0.0181   743
+NCBA falling     0.0010   0.0176   495
+     rising      0.0000   0.0187   743
+SBIC falling     0.0009   0.0272   381
+     rising      0.0005   0.0243   666
+SCBK falling     0.0000   0.0088   495
+     rising      0.0006   0.0141   741
+           avg_ret  avg_vol  days
+npl_label                        
+falling     0.0002   0.0163  4822
+rising      0.0002   0.0187  7282
+
+stage 5 robustness
+Test 1: excluding 2020
+
+- Volatility gap (rising minus falling, bank average): 0.0024 full sample, 0.0012 excluding 2020. Halved; direction holds.
+- Banks with higher volatility in rising years: 9 of 10 full sample, 7 of 10 excluding 2020.
+- Average daily return: rising 0.0002 full sample, 0.0009 excluding 2020. The return difference depends on 2020 and is not reported as a finding.
+- Conclusion: the volatility pattern is weaker than the full sample suggests, but it doesn't depend entirely on 2020. Report as weak, with two rising and two falling years remaining.

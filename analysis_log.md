@@ -68,3 +68,9 @@ Test 1: excluding 2020
 - Banks with higher volatility in rising years: 9 of 10 full sample, 7 of 10 excluding 2020.
 - Average daily return: rising 0.0002 full sample, 0.0009 excluding 2020. The return difference depends on 2020 and is not reported as a finding.
 - Conclusion: the volatility pattern is weaker than the full sample suggests, but it doesn't depend entirely on 2020. Report as weak, with two rising and two falling years remaining.
+TEST 2
+--- Test 2: 40-day window ---
+           avg_ret  avg_vol  days
+npl_label                        
+falling     0.0002   0.0168  4822
+rising      0.0002   0.0194  7282

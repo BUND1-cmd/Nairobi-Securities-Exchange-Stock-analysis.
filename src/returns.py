@@ -67,3 +67,11 @@ if __name__ == '__main__':
     print('--- Test 1: excluding 2020 ---')
     print(bank_avg_no2020.round(4))
     print(per_bank_no2020.round(4))
+    for window in [10, 40]:
+       tmp = df.copy()
+       tmp['vol_20'] = (tmp.groupby('code')['ret']
+                        .rolling(window).std()
+                        .reset_index(level=0, drop=True))
+       _, bank_avg_w = primary_table(tmp)
+       print(f'--- Test 2: {window}-day window ---')
+       print(bank_avg_w.round(4))

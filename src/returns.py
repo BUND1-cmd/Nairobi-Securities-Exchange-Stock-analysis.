@@ -75,3 +75,11 @@ if __name__ == '__main__':
        _, bank_avg_w = primary_table(tmp)
        print(f'--- Test 2: {window}-day window ---')
        print(bank_avg_w.round(4))
+    # Robustness test 3: include the IMH spike rows
+    tmp = rets.copy()
+    tmp['vol_20'] = tmp.groupby('code')['ret'].rolling(20).std().reset_index(level=0, drop=True)
+    tmp['npl_label'] = tmp['date'].dt.year.map(npl_labels())
+    per_bank_spike, bank_avg_spike = primary_table(tmp)
+    print('--- Test 3: spike rows included ---')
+    print(bank_avg_spike.round(4))
+    print(per_bank_spike.round(4))

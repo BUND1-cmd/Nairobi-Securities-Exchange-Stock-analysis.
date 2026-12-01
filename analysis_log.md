@@ -79,3 +79,16 @@ rising      0.0002   0.0178  7282
 npl_label                        
 falling     0.0002   0.0168  4822
 rising      0.0002   0.0194  7282
+Test 3: spike rows included
+
+- Bank average gap: 0.0024 excluded, 0.0028 included. Including the spike widens the gap.
+- IMH gap: 0.0037 excluded, 0.0081 included. The spike more than doubles IMH's gap, so IMH's individual result depends on an unexplained trade.
+- Other nine banks change by less than 0.001. Their results are unaffected.
+- Decision: spike rows stay excluded from the primary result, as decided before the analysis.
+
+Stage 5 summary
+
+- Test 1 (excluding 2020): gap halves to 0.0012. Direction holds, but weaker.
+- Test 2 (window length): gap stable at 0.0022 to 0.0026 across 10, 20 and 40 days.
+- Test 3 (spike rows): primary exclusion is the conservative choice. IMH is sensitive.
+- Overall: rising-NPL years show higher volatility, with a gap of about 0.001 to 0.003 (about 6% to 17% of the falling-year level). The return difference is not robust, because it depends on 2020. Report the volatility pattern as a weak, consistent finding.

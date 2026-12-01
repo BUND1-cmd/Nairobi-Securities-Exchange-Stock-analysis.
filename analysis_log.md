@@ -69,6 +69,11 @@ Test 1: excluding 2020
 - Average daily return: rising 0.0002 full sample, 0.0009 excluding 2020. The return difference depends on 2020 and is not reported as a finding.
 - Conclusion: the volatility pattern is weaker than the full sample suggests, but it doesn't depend entirely on 2020. Report as weak, with two rising and two falling years remaining.
 TEST 2
+--- Test 2: 10-day window ---
+           avg_ret  avg_vol  days
+npl_label                        
+falling     0.0002   0.0156  4822
+rising      0.0002   0.0178  7282
 --- Test 2: 40-day window ---
            avg_ret  avg_vol  days
 npl_label                        
